@@ -1,0 +1,406 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffffff;
+    font-family: "Inika";
+}
+
+.box {
+    width: 1280px;
+    height: 3100px;
+    margin: 0 auto;
+
+}
+
+nav {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    background: #FFFDFD;
+}
+
+nav>img {
+    width: 49px;
+    height: 49px;
+}
+
+a {
+    font-size: 22px;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header>img {
+    width: 590px;
+    height: 523px;
+    border-radius: 3px;
+}
+
+header {
+    width: 100%;
+    height: 600px;
+    background: #FFFDFD;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.header_item1>h1 {
+    width: 540px;
+    font-size: 45px;
+
+}
+
+.header_item1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+main {
+    width: 100%;
+    height: 547px;
+    background: #FFFDFD;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+}
+
+main>h1 {
+    align-items: center;
+}
+
+main>p {
+    text-indent: 30px;
+    text-align: justify;
+    width: 1200px;
+    font-size: 20px;
+
+
+}
+
+.main_item1>img {
+    width: 377px;
+    height: 325px;
+    border-radius: 11px;
+}
+
+.main_item1>p {
+    text-indent: 30px;
+    text-align: justify;
+    width: 800px;
+    font-size: 20px;
+}
+
+.main_item1 {
+    width: 1200px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+aside {
+    width: 100%;
+    height: 860px;
+    background: #FFFDFD;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+aside>img {
+    width: 1091px;
+    height: 601px;
+}
+
+aside>p {
+    text-indent: 30px;
+    text-align: justify;
+    width: 1200px;
+    font-size: 20px;
+
+}
+
+aside>h1 {
+    align-items: center;
+}
+
+section {
+    width: 100%;
+    height: 547px;
+    background: #FFFDFD;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+}
+
+.section_item1>img {
+    width: 426px;
+    height: 404px;
+
+}
+
+.section_item1>p {
+    text-indent: 30px;
+    text-align: justify;
+    width: 800px;
+    font-size: 20px;
+
+}
+
+.section_item1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+footer {
+    width: 100%;
+    height: 300px;
+    background: #FFFDFD;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+}
+
+footer>p {
+    text-indent: 30px;
+    text-align: justify;
+    width: 1200px;
+    font-size: 20px;
+
+    margin-top: 20px;
+}
+
+hr {
+    width: 100%;
+    margin-top: 100px;
+
+}
+
+.swiper {
+    width: 377px;
+    height: 325px;
+}
+
+.swiper-wrapper {
+    background: rgb(255, 255, 255);
+}
+
+.swiper-slide {
+    width: 100%;
+    background: rgb(255, 255, 255);
+}
+
+img {
+    width: 377px;
+    height: 325px;
+    border-radius: 11px;
+}
+
+
+
+@media (min-width: 334px) and (max-width: 768px){
+    .box {
+        width: 100%;
+        height: 5000px;
+        margin: 0 auto;
+    }
+
+    nav {
+        width: 100%;
+        height: 80px;
+        margin: 2px;
+    }
+
+    a {
+        font-size: 10px;
+        padding: 10px;
+    }
+
+    nav>img {
+        width: 35px;
+        height: 35px;
+
+    }
+
+    header {
+        width: 100%;
+        height: 700px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+    }
+
+    .header_item1>h1 {
+        width: 100%;
+        text-align: center;
+        font-size: 35px;
+    }
+
+    header>img {
+        width: 330px;
+        height: 335px;
+
+    }
+
+    main {
+        width: 100%;
+        height: 1400px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    main>p {
+        text-indent: 30px;
+        text-align: justify;
+        width: 310px;
+        font-size: 19px
+    }
+
+    .main_item1 {
+        width: 334px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main_item1>p {
+        text-indent: 30px;
+        text-align: justify;
+        width: 310px;
+        font-size: 19px
+    }
+
+    img {
+        width: 315px;
+        height: 305px;
+        margin: 7px;
+    }
+
+    aside {
+        width: 100%;
+        height: 1000px;
+
+    }
+
+    aside>p {
+        text-indent: 30px;
+        margin: 7px;
+        text-align: justify;
+        width: 310px;
+        font-size: 19px
+    }
+
+    aside>h1 {
+        text-align: center;
+    }
+
+    aside>img {
+        width: 330px;
+        height: 220px;
+    }
+
+    section {
+        width: 100%;
+        height: 1100px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    section>h1 {
+        text-align: center;
+    }
+
+    .section_item1 {
+        width: 334px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .section_item1>p {
+        text-indent: 30px;
+        width: 310px;
+        text-align: justify;
+        margin: 3px;
+        font-size: 19px
+    }
+
+    .section_item1>img {
+        width: 320px;
+        height: 314px;
+    }
+
+    footer {
+        width: 100%;
+        height: 650px;
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    footer>h1 {
+        margin-top: 30px;
+    }
+
+    footer>p {
+        text-indent: 30px;
+        text-align: justify;
+        width: 310px;
+        font-size: 19px
+    }
+
+    footer>h3 {
+        margin-top: 30px;
+        font-size: 20px;
+    }
+
+    hr {
+        width: 334px;
+    }
+
+    .swiper {
+        width: 100%;
+
+    }
+
+    .swiper-wrapper {
+        width: 100%;
+
+    }
+
+    .swiper-slide {
+        width: 100%;
+    }
+
+}
